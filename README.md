@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/license-MIT-green" alt="License">
 </p>
 
-<h1 align="center">求职猫 JobCattr</h1>
+<h1 align="center">求职猫 JobCat</h1>
 <p align="center"><strong>AI 求职军师——从简历解析、JD 匹配、打招呼话术到模拟面试，全程 AI 陪跑</strong></p>
 
 <p align="center"><img src="screenshot.png" width="720" alt="预览截图"></p>
@@ -139,8 +139,8 @@ AI 扮演面试官进行三轮仿真面试：
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/yourname/jobcat.git
-cd jobcat
+git clone https://github.com/yourname/jobCat.git
+cd jobCat
 ```
 
 ### 2. 安装后端依赖
@@ -257,8 +257,6 @@ npx vite --host
 | B | 60-79 | 有机会但需调整包装 |
 | C | 0-59 | 差距较大，建议补齐技能或调整方向 |
 
-评分逻辑：每个维度从 20 分起评（默认不匹配），找到证据才加分。不同 JD 之间分数必须有明显差距。
-
 ### 2. 面试评分
 
 | 等级 | 分数 | 含义 |
@@ -267,5 +265,4 @@ npx vite --host
 | B | 60-79 | 有逻辑有案例，准备充分 |
 | C | 0-59 | 敷衍、空洞、没有具体事例 |
 
-评分逻辑：每个问题从 20 分起评（默认毫无准备）。没有 STAR 法则、没有数字、没有具体项目名 → 最高 45 分。
 
