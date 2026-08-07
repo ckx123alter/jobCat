@@ -1,0 +1,81 @@
+/* ============================================
+   求职喵 — Tailwind CSS v4 设计系统
+   ============================================ */
+
+@import "tailwindcss";
+
+/* ---- 自定义主题 ---- */
+@theme {
+  --color-brand-50: #FEF7EF;
+  --color-brand-100: #FDF0E0;
+  --color-brand-200: #FBE1C0;
+  --color-brand-300: #F9CC8C;
+  --color-brand-400: #F0B868;
+  --color-brand-500: #E8B878;
+  --color-brand-600: #7A4A28;
+  --color-brand-700: #6A3E1E;
+  --color-brand-800: #5A3214;
+
+  --color-ink-900: #1A100C;
+  --color-ink-600: #7A6458;
+  --color-ink-400: #B8A89E;
+
+  --color-warm-50: #FFFAF5;
+  --color-warm-100: #FFF5EC;
+  --color-warm-200: #EDE4DA;
+
+  --color-success-50: #EEF5ED;
+  --color-success-500: #5B8C5A;
+  --color-warning-50: #FDF3E8;
+  --color-warning-500: #E8943A;
+  --color-danger-50: #FDF0F0;
+  --color-danger-500: #D95555;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ---- 基础样式 ---- */
+html {
+  scrollbar-gutter: stable;
+}
+body {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.6;
+  background: var(--color-warm-50);
+  color: var(--color-ink-900);
+  margin: 0;
+}
+
+/* ---- 动画 ---- */
+@keyframes toastIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ---- 页面切换过渡 ---- */
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+.page-enter-from {
+  opacity: 0;
+  transform: translateY(6px);
+}
+.page-leave-to {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+
+/* ---- 打印 ---- */
+@media print {
+  nav, .no-print { display: none !important; }
+  body { background: #fff !important; }
+}
